@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comic Quiz Challenge</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📚 COMIC QUIZ CHALLENGE</h1>
+
+<div class="card">
+
+<h2>Masukkan Nama Peserta</h2>
+
+<input type="text" id="nama" placeholder="Nama Lengkap">
+
+<br><br>
+
+<button onclick="mulaiQuiz()">Mulai Ujian</button>
+
+<a href="history.html">
+<button>Riwayat Ujian</button>
+</a>
+
+</div>
+
+</div>
+
+<script>
+
+function mulaiQuiz(){
+
+const nama=document.getElementById('nama').value.trim();
+
+if(nama===""){
+alert("Masukkan nama terlebih dahulu!");
+return;
+}
+
+localStorage.setItem("peserta",nama);
+
+window.location="quiz.html";
+}
+
+</script>
+
+</body>
+</html>
